@@ -4,7 +4,7 @@ magscale 1 10
 timestamp 1788468718
 << pwell >>
 rect -336 -1356 336 1356
-<< psubdiff >>
+<< mvpsubdiff >>
 rect -312 1260 312 1332
 rect -312 1216 -240 1260
 rect -312 -1216 -299 1216
@@ -18,7 +18,7 @@ rect 240 -1216 253 -1165
 rect 299 -1216 312 -1165
 rect 240 -1260 312 -1216
 rect -312 -1332 312 -1260
-<< psubdiffcont >>
+<< mvpsubdiffcont >>
 rect -299 -1216 -253 1216
 rect 253 -1004 299 1216
 rect 253 -1216 299 -1165
@@ -34,7 +34,7 @@ rect -100 -1120 100 -1107
 << polycontact >>
 rect -87 1061 87 1107
 rect -87 -1107 87 -1061
-<< nhighres >>
+<< mvnhighres >>
 rect -100 -998 100 998
 << metal1 >>
 rect -299 1273 299 1319

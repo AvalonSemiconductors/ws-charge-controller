@@ -1,7 +1,7 @@
 magic
 tech gf180mcuD
 magscale 1 10
-timestamp 1790475910
+timestamp 1791848589
 << nwell >>
 rect 10905 5768 10970 6342
 rect 13018 5768 13082 6342
@@ -382,63 +382,63 @@ rect 8883 4549 10953 4605
 rect 11009 4549 11019 4605
 rect 8883 4520 11019 4549
 use diode_pd2nw_06v0_BSVYCM  D3
-timestamp 1790381546
+timestamp 1791848589
 transform 1 0 16243 0 1 5156
 box -397 -397 397 397
 use schmitt  x1
-timestamp 1790381546
+timestamp 1791848589
 transform 1 0 18930 0 1 4391
 box 776 -26 2629 2657
 use comparator  x2
-timestamp 1790381546
+timestamp 1791848589
 transform 1 0 2843 0 1 3406
 box 1104 713 8096 3396
 use cap_mim_2p0fF_XFL9JC  XC1
-timestamp 1790381546
+timestamp 1791848589
 transform 1 0 7083 0 1 5474
 box -2240 -2120 2240 2120
 use cap_mim_2p0fF_XFL9JC  XC2
-timestamp 1790381546
+timestamp 1791848589
 transform 1 0 16049 0 1 5475
 box -2240 -2120 2240 2120
 use pfet_06v0_MZ7ZCL  XM1
-timestamp 1790381546
+timestamp 1791848589
 transform 0 1 11994 -1 0 6055
 box -319 -1056 319 1056
 use pfet_06v0_BNZKLC  XM2
-timestamp 1790381546
+timestamp 1791848589
 transform 1 0 13714 0 1 6092
 box -664 -356 664 356
 use nfet_06v0_F9T43D  XM3
-timestamp 1790381546
+timestamp 1791848589
 transform 0 1 11994 -1 0 5219
 box -334 -1056 334 1056
 use nfet_06v0_JH3NW5  XM4
-timestamp 1790381546
+timestamp 1791848589
 transform 1 0 14114 0 1 5197
 box -1064 -356 1064 356
 use nfet_06v0_F9T43D  XM5
-timestamp 1790381546
+timestamp 1791848589
 transform 1 0 2625 0 1 4532
 box -334 -1056 334 1056
 use pfet_06v0_T2KPBB  XM6
-timestamp 1790381546
+timestamp 1791848589
 transform 1 0 17042 0 1 6092
 box -2664 -356 2664 356
 use nfet_06v0_YZP568  XM7
-timestamp 1790381546
+timestamp 1791848589
 transform 1 0 15512 0 1 5197
 box -334 -356 334 356
 use ppolyf_u_1k_6p0_FWKQCA  XR4
-timestamp 1790381546
+timestamp 1791848589
 transform 1 0 3303 0 1 6557
 box -344 -1066 344 1066
 use ppolyf_u_1k_6p0_JWDGND  XR5
-timestamp 1790381546
+timestamp 1791848589
 transform 1 0 3303 0 1 5161
 box -376 -652 533 477
 use ppolyf_u_1k_6p0_HD5RNU  XR6
-timestamp 1790381546
+timestamp 1791848589
 transform 0 1 4498 -1 0 3820
 box -344 -1366 344 1366
 << labels >>

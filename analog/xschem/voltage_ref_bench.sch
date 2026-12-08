@@ -5,77 +5,55 @@ V {}
 S {}
 F {}
 E {}
-B 2 870 -470 1460 -10 {flags=graph
-ypos1=0
-ypos2=2
-divy=5
-subdivy=1
-unity=1
-x1=-1.1566984e-07
-x2=2.9884317e-05
-divx=5
-subdivx=1
-
-unitx=1
-dataset=-1
-color=7
-node=I(V1)
-y2=5e-4
-y1=-0.0005}
 B 2 240 -250 830 210 {flags=graph
+y1=0.74
+y2=0.747
 ypos1=0
 ypos2=2
-divy=5
-subdivy=1
-unity=1
-x1=-1.1566984e-07
-x2=2.9884317e-05
+divy=10
+subdivy=0.05
+x1=4.5
+x2=5.5
 divx=5
 subdivx=1
+node=VREF
+color=4
 
 unitx=1
-dataset=-1
-color=4
-node=vref
-y1=0.65
-y2=0.75
-hilight_wave=0}
-B 2 240 -710 830 -250 {flags=graph
+dataset=-1}
+B 2 120 -760 710 -300 {flags=graph
+y1=0.6
+y2=0.8
 ypos1=0
 ypos2=2
-divy=5
-subdivy=1
-unity=1
-x1=-1.1566984e-07
-x2=2.9884317e-05
+divy=10
+subdivy=0.05
+x1=0
+x2=85
 divx=5
 subdivx=1
+node=VREF
+color=4
 
 unitx=1
-dataset=-1
-color=4
-node=net1
-y1=0
-y2=6}
-N -110 -70 -110 -30 {lab=#net1}
-N -110 -70 -10 -70 {lab=#net1}
-N -110 30 -110 70 {lab=GND}
-N -110 70 -10 70 {lab=GND}
+dataset=-1}
 N 40 0 70 0 {lab=VREF}
-C {vsource.sym} -110 0 0 0 {name=V1 value="PULSE(5 6 15u 0.1u 0.1u 100u 200u 0)" savecurrent=false}
-C {devices/code_shown.sym} -550 -370 0 0 {name=NGSPICE only_toplevel=true
+N -10 -90 -10 -70 {lab=S}
+C {devices/code_shown.sym} -580 -370 0 0 {name=NGSPICE only_toplevel=true
 value="
+vs s 0 5
+.temp 27
 .control
 save all
-tran 1n 30u
-remzerovec
+*dc vs 4.5 5.5 0.01
+dc temp 0 85 5
 write voltage_ref_bench.raw
 .endc
 "}
 C {devices/code_shown.sym} -1130 -60 0 0 {name=MODELS only_toplevel=true
 format="tcleval( @value )"
 value="
-.include /run/media/veracrypt1/gf180mcu-project-template/analog/xschem/extracted/voltage_ref_f.spice
+.include /foss/designs/charger/xschem/extracted/voltage_ref_f.spice
 .include $::180MCU_MODELS/design.ngspice
 .lib $::180MCU_MODELS/sm141064.ngspice typical
 .lib $::180MCU_MODELS/sm141064.ngspice res_typical
@@ -89,5 +67,6 @@ xschem raw_read $netlist_dir/[file tail [file rootname [xschem get current_name]
 "
 }
 C {devices/lab_pin.sym} 70 0 2 0 {name=l53 sig_type=std_logic lab=VREF}
-C {gnd.sym} -110 70 0 0 {name=l52 lab=GND}
-C {extracted/voltage_ref_f.sym} 100 0 0 0 {name=x1}
+C {gnd.sym} -10 70 0 0 {name=l52 lab=GND}
+C {devices/lab_pin.sym} -10 -90 1 0 {name=l1 sig_type=std_logic lab=S}
+C {voltage_ref.sym} 100 0 0 0 {name=x1}

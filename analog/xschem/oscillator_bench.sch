@@ -48,6 +48,7 @@ N -250 -60 -250 -30 {lab=WEH}
 N -250 140 -250 150 {lab=GND}
 C {devices/code_shown.sym} -1180 -240 0 0 {name=NGSPICE only_toplevel=true
 value="
+.OPTIONS DEVICE TEMP=27
 .TRAN 1n 30u 0 10n
 .PRINT TRAN FORMAT=raw file=oscillator_bench.raw v(*) i(*)
 .MEASURE TRAN oscdut DUTY v(OSC) ON=4 OFF=1

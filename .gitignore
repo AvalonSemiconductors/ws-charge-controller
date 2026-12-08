@@ -11,3 +11,5 @@ digital/fixed.mid
 *.class
 digital/runs/
 digital/bench/obj_dir/
+analog/gds/flattened.gds
+analog/gds/backups/

@@ -1,0 +1,157 @@
+magic
+tech gf180mcuD
+magscale 1 10
+timestamp 1791820967
+<< error_p >>
+rect -506 63 -495 109
+rect -204 63 -193 109
+rect 98 63 109 109
+rect 400 63 411 109
+rect -638 -23 -627 23
+rect -336 -23 -325 23
+rect -34 -23 -23 23
+rect 268 -23 279 23
+rect 570 -23 581 23
+rect -506 -109 -495 -63
+rect -204 -109 -193 -63
+rect 98 -109 109 -63
+rect 400 -109 411 -63
+<< nwell >>
+rect -816 -286 816 286
+<< hvpmos >>
+rect -508 -30 -398 30
+rect -206 -30 -96 30
+rect 96 -30 206 30
+rect 398 -30 508 30
+<< mvpdiff >>
+rect -640 30 -568 36
+rect -338 30 -266 36
+rect -36 30 36 36
+rect 266 30 338 36
+rect 568 30 640 36
+rect -640 23 -508 30
+rect -640 -23 -627 23
+rect -581 -23 -508 23
+rect -640 -30 -508 -23
+rect -398 23 -206 30
+rect -398 -23 -325 23
+rect -279 -23 -206 23
+rect -398 -30 -206 -23
+rect -96 23 96 30
+rect -96 -23 -23 23
+rect 23 -23 96 23
+rect -96 -30 96 -23
+rect 206 23 398 30
+rect 206 -23 279 23
+rect 325 -23 398 23
+rect 206 -30 398 -23
+rect 508 23 640 30
+rect 508 -23 581 23
+rect 627 -23 640 23
+rect 508 -30 640 -23
+rect -640 -36 -568 -30
+rect -338 -36 -266 -30
+rect -36 -36 36 -30
+rect 266 -36 338 -30
+rect 568 -36 640 -30
+<< mvpdiffc >>
+rect -627 -23 -581 23
+rect -325 -23 -279 23
+rect -23 -23 23 23
+rect 279 -23 325 23
+rect 581 -23 627 23
+<< mvnsubdiff >>
+rect -784 182 784 254
+rect -784 138 -712 182
+rect -784 -138 -771 138
+rect -725 -138 -712 138
+rect 712 138 784 182
+rect -784 -182 -712 -138
+rect 712 -138 725 138
+rect 771 -138 784 138
+rect 712 -182 784 -138
+rect -784 -254 784 -182
+<< mvnsubdiffcont >>
+rect -771 -138 -725 138
+rect 725 -138 771 138
+<< polysilicon >>
+rect -508 109 -398 122
+rect -508 63 -495 109
+rect -411 63 -398 109
+rect -508 30 -398 63
+rect -206 109 -96 122
+rect -206 63 -193 109
+rect -109 63 -96 109
+rect -206 30 -96 63
+rect 96 109 206 122
+rect 96 63 109 109
+rect 193 63 206 109
+rect 96 30 206 63
+rect 398 109 508 122
+rect 398 63 411 109
+rect 495 63 508 109
+rect 398 30 508 63
+rect -508 -63 -398 -30
+rect -508 -109 -495 -63
+rect -411 -109 -398 -63
+rect -508 -122 -398 -109
+rect -206 -63 -96 -30
+rect -206 -109 -193 -63
+rect -109 -109 -96 -63
+rect -206 -122 -96 -109
+rect 96 -63 206 -30
+rect 96 -109 109 -63
+rect 193 -109 206 -63
+rect 96 -122 206 -109
+rect 398 -63 508 -30
+rect 398 -109 411 -63
+rect 495 -109 508 -63
+rect 398 -122 508 -109
+<< polycontact >>
+rect -495 63 -411 109
+rect -193 63 -109 109
+rect 109 63 193 109
+rect 411 63 495 109
+rect -495 -109 -411 -63
+rect -193 -109 -109 -63
+rect 109 -109 193 -63
+rect 411 -109 495 -63
+<< metal1 >>
+rect -771 195 771 241
+rect -771 138 -725 195
+rect 725 138 771 195
+rect -506 63 -495 109
+rect -411 63 -400 109
+rect -204 63 -193 109
+rect -109 63 -98 109
+rect 98 63 109 109
+rect 193 63 204 109
+rect 400 63 411 109
+rect 495 63 506 109
+rect -638 -23 -627 23
+rect -581 -23 -570 23
+rect -336 -23 -325 23
+rect -279 -23 -268 23
+rect -34 -23 -23 23
+rect 23 -23 34 23
+rect 268 -23 279 23
+rect 325 -23 336 23
+rect 570 -23 581 23
+rect 627 -23 638 23
+rect -506 -109 -495 -63
+rect -411 -109 -400 -63
+rect -204 -109 -193 -63
+rect -109 -109 -98 -63
+rect 98 -109 109 -63
+rect 193 -109 204 -63
+rect 400 -109 411 -63
+rect 495 -109 506 -63
+rect -771 -195 -725 -138
+rect 725 -195 771 -138
+rect -771 -241 771 -195
+<< properties >>
+string FIXED_BBOX -748 -218 748 218
+string gencell pfet_06v0
+string library gf180mcu
+string parameters w 0.3 l 0.55 m 1 nf 4 diffcov 100 polycov 100 guard 1 glc 1 grc 1 gtc 0 gbc 0 tbcov 100 rlcov 100 topc 1 botc 1 poverlap 0 doverlap 1 lmin 0.55 wmin 0.3 class mosfet full_metal 1 compatible {pfet_03v3 pfet_05v0 pfet_06v0} ad {int((nf+1)/2) * W/nf * 0.18u} as {int((nf+2)/2) * W/nf * 0.18u} pd {2*int((nf+1)/2) * (W/nf + 0.18u)} ps {2*int((nf+2)/2) * (W/nf + 0.18u)} nrd {0.18u / W} nrs {0.18u / W} sa 0 sb 0 sd 0
+<< end >>

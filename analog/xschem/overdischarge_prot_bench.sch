@@ -63,11 +63,10 @@ N -360 -20 -360 90 {lab=VDD}
 N -290 -0 -260 0 {lab=GND}
 N 40 -10 70 -10 {lab=SAFE}
 N -370 -20 -360 -20 {lab=VDD}
-N -270 10 -260 10 {lab=GND}
-N -270 0 -270 10 {lab=GND}
-N -260 10 -260 30 {lab=GND}
 N 40 10 70 10 {lab=PU}
 N 40 30 70 30 {lab=PD}
+N -260 10 -260 60 {lab=VDD}
+N -360 60 -260 60 {lab=VDD}
 C {devices/code_shown.sym} -1140 -200 0 0 {name=NGSPICE only_toplevel=true
 value="
 .TRAN 1n 10u 0 10n
@@ -86,6 +85,7 @@ C {devices/code_shown.sym} -1620 160 0 0 {name=MODELS only_toplevel=true
 format="tcleval( @value )"
 value="
 .include /run/media/veracrypt1/ws-charge-controller/analog/xschem/extracted/overdischarge_prot_f.spice
+*.include /foss/designs/charger/xschem/extracted/overdischarge_prot_f.spice
 .include $::PDK_ROOT/gf180mcuD/libs.tech/xyce/design.xyce
 .lib $::PDK_ROOT/gf180mcuD/libs.tech/xyce/sm141064.xyce typical
 .lib $::PDK_ROOT/gf180mcuD/libs.tech/xyce/sm141064.xyce res_typical
@@ -107,4 +107,4 @@ C {lab_pin.sym} 70 -10 0 1 {name=p2 sig_type=std_logic lab=SAFE}
 C {lab_pin.sym} -370 -20 2 1 {name=p1 sig_type=std_logic lab=VDD}
 C {lab_pin.sym} 70 10 0 1 {name=p3 sig_type=std_logic lab=PU}
 C {lab_pin.sym} 70 30 0 1 {name=p4 sig_type=std_logic lab=PD}
-C {extracted/overdischarge_prot_f.sym} -100 10 0 0 {name=x1}
+C {overdischarge_prot.sym} -100 10 0 0 {name=x1}

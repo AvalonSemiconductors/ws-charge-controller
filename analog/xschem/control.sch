@@ -85,7 +85,7 @@ N 2180 310 2190 310 {lab=VDD}
 N 2180 450 2190 450 {lab=VSS}
 N 2190 420 2190 450 {lab=VSS}
 N 2180 420 2190 420 {lab=VSS}
-N 1570 680 1570 700 {lab=#net4}
+N 1570 680 1570 700 {lab=LEN}
 N 1570 650 1580 650 {lab=VDD}
 N 1580 620 1580 650 {lab=VDD}
 N 1570 620 1580 620 {lab=VDD}
@@ -102,20 +102,20 @@ N 630 220 640 220 {lab=WM}
 N 630 120 630 220 {lab=WM}
 N 770 110 930 110 {lab=OPOUT}
 N 880 110 880 220 {lab=OPOUT}
-N 360 -720 520 -720 {lab=#net5}
+N 360 -720 520 -720 {lab=#net4}
 N 560 -640 560 -620 {lab=VSS}
-N 520 -700 520 -600 {lab=#net6}
-N 510 -600 520 -600 {lab=#net6}
-N 520 -600 530 -600 {lab=#net6}
+N 520 -700 520 -600 {lab=#net5}
+N 510 -600 520 -600 {lab=#net5}
+N 520 -600 530 -600 {lab=#net5}
 N 480 -620 560 -620 {lab=VSS}
 N 450 -620 480 -620 {lab=VSS}
 N 450 -620 450 -600 {lab=VSS}
 N 660 -710 660 -600 {lab=REFAMP}
 N 590 -600 660 -600 {lab=REFAMP}
 N 560 -290 560 -270 {lab=VSS}
-N 520 -350 520 -250 {lab=#net7}
-N 510 -250 520 -250 {lab=#net7}
-N 520 -250 530 -250 {lab=#net7}
+N 520 -350 520 -250 {lab=#net6}
+N 510 -250 520 -250 {lab=#net6}
+N 520 -250 530 -250 {lab=#net6}
 N 480 -270 560 -270 {lab=VSS}
 N 450 -270 480 -270 {lab=VSS}
 N 450 -270 450 -250 {lab=VSS}
@@ -131,9 +131,9 @@ N 670 200 790 200 {lab=VSS}
 N 790 200 850 200 {lab=VSS}
 N 680 730 720 730 {lab=DISABLE}
 N 320 710 380 710 {lab=CE}
-N 2040 640 2040 850 {lab=#net8}
-N 380 850 2040 850 {lab=#net8}
-N 380 730 380 850 {lab=#net8}
+N 2040 640 2040 850 {lab=CEN}
+N 380 850 2040 850 {lab=CEN}
+N 380 730 380 850 {lab=CEN}
 N 720 500 720 730 {lab=DISABLE}
 N 760 610 760 620 {lab=VSS}
 N 760 610 770 610 {lab=VSS}
@@ -143,7 +143,7 @@ N 760 460 760 470 {lab=VDD}
 N 760 470 770 470 {lab=VDD}
 N 770 470 770 500 {lab=VDD}
 N 760 500 770 500 {lab=VDD}
-N 760 530 760 550 {lab=#net9}
+N 760 530 760 550 {lab=#net7}
 N 770 470 890 470 {lab=VDD}
 N 890 500 900 500 {lab=VDD}
 N 900 470 900 500 {lab=VDD}
@@ -152,15 +152,15 @@ N 770 610 890 610 {lab=VSS}
 N 890 610 900 610 {lab=VSS}
 N 900 580 900 610 {lab=VSS}
 N 890 580 900 580 {lab=VSS}
-N 760 540 850 540 {lab=#net9}
-N 850 500 850 540 {lab=#net9}
-N 850 540 850 580 {lab=#net9}
+N 760 540 850 540 {lab=#net7}
+N 850 500 850 540 {lab=#net7}
+N 850 540 850 580 {lab=#net7}
 N 890 540 900 540 {lab=CHRGb}
 N 890 530 890 540 {lab=CHRGb}
 N 890 540 890 550 {lab=CHRGb}
-N 1570 680 1710 680 {lab=#net4}
-N 1710 620 1710 680 {lab=#net4}
-N 1710 620 1740 620 {lab=#net4}
+N 1570 680 1710 680 {lab=LEN}
+N 1710 620 1710 680 {lab=LEN}
+N 1710 620 1740 620 {lab=LEN}
 N 1680 550 1680 640 {lab=LATCH}
 N 1680 640 1740 640 {lab=LATCH}
 N 1240 250 1390 250 {lab=GATE}
@@ -179,7 +179,6 @@ C {opin.sym} 900 540 0 0 {name=p9 lab=CHRGb}
 C {opin.sym} 2200 380 0 0 {name=p10 lab=DONEb}
 C {iopin.sym} 1220 730 0 0 {name=p11 lab=PROG}
 C {opin.sym} 1680 130 0 0 {name=p12 lab=PWRENb}
-C {refgens.sym} 140 100 0 0 {name=x1}
 C {lab_pin.sym} -10 60 0 0 {name=p13 sig_type=std_logic lab=VDD}
 C {lab_pin.sym} -10 80 0 0 {name=p14 sig_type=std_logic lab=VSS}
 C {opin.sym} 1220 710 0 0 {name=p15 lab=GATE}
@@ -517,3 +516,4 @@ spiceprefix=X
 C {lab_pin.sym} 720 730 3 0 {name=p27 sig_type=std_logic lab=DISABLE}
 C {lab_pin.sym} 1710 680 3 0 {name=p29 sig_type=std_logic lab=LEN}
 C {lab_pin.sym} 380 850 3 0 {name=p42 sig_type=std_logic lab=CEN}
+C {refgens.sym} 140 100 0 0 {name=x1}

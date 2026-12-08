@@ -1,7 +1,7 @@
 magic
 tech gf180mcuD
 magscale 1 10
-timestamp 1790475910
+timestamp 1791848589
 << pwell >>
 rect -1407 1520 -783 1584
 rect -751 1552 864 6284
@@ -189,35 +189,35 @@ rect 2031 3169 2037 3260
 rect 2159 3169 2877 3260
 rect 2031 3163 2877 3169
 use opamp_weird  x1
-timestamp 1790380931
+timestamp 1791848589
 transform 1 0 2503 0 1 -416
 box 1337 8 8182 3927
 use ppolyf_u_1k_6p0_HD5RNU  XR1
-timestamp 1790381546
+timestamp 1791848589
 transform 0 1 -73 -1 0 1208
 box -344 -1366 344 1366
 use ppolyf_u_1k_6p0_A62U33  XR2
-timestamp 1790350005
+timestamp 1791848589
 transform 1 0 -1095 0 1 3918
 box -344 -2366 344 2366
 use ppolyf_u_1k_6p0_HD5RNU  XR3
-timestamp 1790381546
+timestamp 1791848589
 transform 0 1 2523 -1 0 1208
 box -344 -1366 344 1366
 use ppolyf_u_1k_6p0_A62U33  XR4
-timestamp 1790350005
+timestamp 1791848589
 transform 1 0 1208 0 1 3918
 box -344 -2366 344 2366
 use ppolyf_u_1k_6p0_A62U33  XR5
-timestamp 1790350005
+timestamp 1791848589
 transform 1 0 3255 0 1 3918
 box -344 -2366 344 2366
 use ppolyf_u_1k_6p0_A62U33  XR6
-timestamp 1790350005
+timestamp 1791848589
 transform 0 1 927 -1 0 520
 box -344 -2366 344 2366
 use rm1_3R2H6W  XR7
-timestamp 1790350005
+timestamp 1791848589
 transform 0 1 11684 -1 0 1685
 box -60 -563 60 563
 << labels >>

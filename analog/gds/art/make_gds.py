@@ -20,7 +20,8 @@ def convert_to_gds(
     pixel_size=6,
     foreground=["1/0"],
     boundaries=["0/0"],
-    aggressive_fixes=False
+    aggressive_fixes=False,
+    gap_width=0
 ):
 
     ly = db.Layout()
@@ -142,7 +143,7 @@ def convert_to_gds(
             pixel = new_image_binary.getpixel((x, y))
 
             if pixel and not invert or not pixel and invert:
-                pixel = db.DBox(0.0, 0.0, pixel_size, pixel_size).moved(
+                pixel = db.DBox(0.0, 0.0, pixel_size - gap_width, pixel_size).moved(
                     x * pixel_size, (new_image_binary.height - y - 1) * pixel_size
                 )
 
@@ -183,6 +184,9 @@ if __name__ == "__main__":
     parser.add_argument("--cellname", default="TOP", help="top cellname")
     parser.add_argument(
         "--pixel-size", type=float, default=0.3, help="pixel size in um"
+    )
+    parser.add_argument(
+        "--gap-width", type=float, default=0.0, help="gap between pixels for dithering effect (experimental)"
     )
     parser.add_argument(
         "--scale", type=float, default=1.0, help="downscale the image, e.g. 0.5"
@@ -227,5 +231,6 @@ if __name__ == "__main__":
         foreground=args.foreground,
         boundaries=args.boundary,
         aggressive_fixes=args.aggressive_fixes,
-        do_fixing=not args.dontfix
+        do_fixing=not args.dontfix,
+        gap_width=args.gap_width
     )
